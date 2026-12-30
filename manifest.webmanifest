@@ -1,7 +1,6 @@
 {
-  "name": "작은 오락실",
-  "short_name": "작은 오락실",
-  "description": "한 손으로 하는 폰 게임 세 개",
+  "name": "게임 테스트",
+  "short_name": "게임 테스트",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
